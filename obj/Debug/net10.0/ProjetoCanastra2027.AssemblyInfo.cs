@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjetoCanastra2027")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1662fe702cd7aacab78295554362b353ccced5ac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5e8a3d9c264166aa9860f03fc4670b458d2c8df4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjetoCanastra2027")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjetoCanastra2027")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
